@@ -121,7 +121,7 @@ select_all : fonction qui permet de selectionner ou deselectionner les objets pr
 
 bpy.data.objects: donne acces a la liste des object disponible:
 
-dans blender, on retrouve la liste avec le nom de chauqe objet dans longlet scene collection 
+dans blender, on retrouve la liste avec le nom de chauqe objet dans longlet **scene collection**
 
 <img src="/420-5G4/images/tutoriel.png" alt="onglet scene">
 
