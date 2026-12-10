@@ -134,3 +134,10 @@ do_unlink=True: avec cette fonction il est retirer de toute les collection dont 
 
 
 # 3. Controler une scene avec tkinter
+
+En tant qEtudiants en informatiques, je ne penses pas que vous avez besoi9n un introduction a tkinter mais laisser moi vous faire un petit rapelle: Cest une bibliotheque qui se charge des interface graphique dans python. Comme blender fait lusage unique de sa bibliotheque bpy, il est donc necessaire de faire communiquer les deux programmes .Dans ce projet, nous allons donc utiliser un fichier json en intermediaire.
+
+Tkinter enregistras les commande et les parametre faite dans le fichier bpy , a laide du fichier json afin que ces composantes puissent communiquer ensemble. Cela fera en sorte que les commande seront appliquer a la scene
+
+fonctionalit/es du projet dans tkinter
+
